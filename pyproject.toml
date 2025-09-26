@@ -1,0 +1,21 @@
+[project]
+name = "magento_importer"
+version = "0.1.0"
+description = "Validateur d'import de fichiers produits pour Magento2"
+authors = [{ name = "Moizant", email = "romain.moizant@zento.fr" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "openpyxl",   # nécessaire pour lire/écrire des fichiers Excel
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = [
+    "tests",
+]

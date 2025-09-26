@@ -1,0 +1,57 @@
+# ------------------------------
+# Python
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------
+# Virtual environment
+# ------------------------------
+.venv/
+env/
+venv/
+ENV/
+.zed/
+
+# ------------------------------
+# IDE / Editor
+# ------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------------
+# OS Files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Test / Coverage
+# ------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# ------------------------------
+# Jupyter Notebooks
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# Excel / CSV temporary files
+# ------------------------------
+*.xlsx
+*.xls
+*.csv
+
+# ------------------------------
+# Distribution / Packaging
+# ------------------------------
+build/
+dist/
+*.egg-info/
+*.egg
